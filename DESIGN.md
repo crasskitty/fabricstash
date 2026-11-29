@@ -1,5 +1,5 @@
 ---
-name: "My Fabric Cuts"
+name: "My Fabric Catalog"
 description: A quiet shelf of cloth, on cool paper, with one sea-glass accent.
 colors:
   sea-glass: "#215E70"
@@ -74,13 +74,13 @@ components:
     size: "44px"
 ---
 
-# Design System: My Fabric Cuts
+# Design System: My Fabric Catalog
 
 ## Overview
 
 **Creative North Star: "A coastal morning shelf"**
 
-My Fabric Cuts is a shelf you can scan in north light. The ground is cool paper, the type is soft blue-charcoal, and one sea-glass accent marks the action and the selected card. The cloth photos carry the color. The chrome stays quiet.
+My Fabric Catalog is a shelf you can scan in north light. The ground is cool paper, the type is soft blue-charcoal, and one sea-glass accent marks the action and the selected card. The cloth photos carry the color. The chrome stays quiet.
 
 The brown, kraft, camel, and dark-wood studio is gone, including its serif titles and madder buttons. San Francisco (the system face) carries every label so the shelf follows the reading size the owner already set. Depth comes from a card lifted one step off the paper, not from a shadow.
 

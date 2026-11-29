@@ -1,8 +1,8 @@
 # Public name candidates
 
-Ashley rejected **Stash**, **FabricStash**, and **FabricStash Cloth**. The public name is **My Fabric Cuts**. Apple accepted that App Store title on 27 November 2026 for Apple ID 6839844744, locale en-US.
+Ashley rejected **Stash**, **FabricStash**, and **FabricStash Cloth**. The public name is **My Fabric Catalog**. The owner confirmed it. The existing App Store record is Apple ID 6839844744, locale en-US. Apple accepted an earlier title, My Fabric Cuts, for that record on 27 November 2026. The name to use now is My Fabric Catalog.
 
-Use My Fabric Cuts on the App Store, on the home screen, and in the listing, privacy policy, and review notes. The bundle id stays `com.ashleyneale.fabricstash`. The unlock product id stays `com.ashleyneale.fabricstash.unlock`. The Xcode target, scheme, and Swift module stay FabricStash. Those identifiers are not the name on the home screen.
+Use My Fabric Catalog on the App Store, on the home screen, and in the listing, privacy policy, and review notes. The bundle id stays `com.ashleyneale.fabricstash`. The unlock product id stays `com.ashleyneale.fabricstash.unlock`. The Xcode target, scheme, and Swift module stay FabricStash. Those identifiers are not the name on the home screen.
 
 This is an App Store title check, not a trademark search. A name can still be registered as a mark, and Apple can still refuse a name it finds confusingly similar.
 
@@ -10,7 +10,7 @@ Searches were run on 21 November 2026 against the iTunes Search API (`entity=sof
 
 ## Recommendation
 
-**Public name: My Fabric Cuts.** Ashley chose it. Apple accepted that App Store title on 27 November 2026 for Apple ID 6839844744, locale en-US. The home-screen name and the App Store name are My Fabric Cuts.
+**Public name: My Fabric Catalog.** The owner confirmed it. The home-screen name and the App Store name are My Fabric Catalog. The existing App Store record is Apple ID 6839844744, locale en-US. Apple accepted an earlier title, My Fabric Cuts, for that record on 27 November 2026.
 
 **Not used: Bolt & Bobbin.** The 21 November 2026 search did not return a title match, and it was a draft in this kit. It is not the public name.
 
@@ -123,7 +123,7 @@ No app is titled exactly Pleats. Close titles:
 
 Searches: iTunes Search API, US, terms `Bolt & Bobbin` and `Bolt and Bobbin`.
 
-No title matched. The first results were hardware and puzzle apps (Flange Bolt Size & Torque, Unscrew Jam: Nut & Bolt Puzzle, Bolt IQ+), not a sewing app with this name. It is not the name on the App Store. Apple accepted **My Fabric Cuts** for Apple ID 6839844744 on 27 November 2026.
+No title matched. The first results were hardware and puzzle apps (Flange Bolt Size & Torque, Unscrew Jam: Nut & Bolt Puzzle, Bolt IQ+), not a sewing app with this name. It is not the name on the App Store. The public name is **My Fabric Catalog**.
 
 ## The Cutting Table — apparently clear
 
